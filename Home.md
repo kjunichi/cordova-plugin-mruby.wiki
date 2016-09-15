@@ -8,6 +8,10 @@ Welcome to the cordova-plugin-mruby wiki!
 
 - http://runstant.com/kjunichi/projects/0a69b00a
 
+#### Link
+
+- http://qiita.com/kjunichi/items/3cdea65ac3c22563b6e7
+
 ## API 
 
 ```javascript
