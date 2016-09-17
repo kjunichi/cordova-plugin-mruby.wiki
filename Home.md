@@ -30,6 +30,7 @@ cordova.getThreadPool().execute(new Runnable() {
     }
   }
 });
+```
 
 #### Link
 
